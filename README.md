@@ -18,7 +18,7 @@ This tool lets a utility planner pick a county, set adoption rates for heat pump
 
 ## Approach
 
-1. **Current load (all homes):** NREL [ResStock](https://resstock.nrel.gov/) county aggregates give 15-minute electricity use for every home in each South Carolina county (single-family, multi-family, and mobile homes), from the AMY2018 release on NREL's public S3 data lake.
+1. **Current load (all homes):** NREL [ResStock](https://resstock.nlr.gov/) county aggregates give 15-minute electricity use for every home in each South Carolina county (single-family, multi-family, and mobile homes), from the AMY2018 release on NREL's public S3 data lake.
 2. **Heat pumps:** For the chosen share of gas, propane, and oil-heated homes, fuel used for heating is converted to delivered heat (80% furnace efficiency), then to heat pump electricity using the selected efficiency (COP).
 3. **EV charging:** Each EV needs `daily miles × kWh/mile` per day. Unmanaged charging starts when drivers get home (centered on 6 PM); managed charging is staggered across an 11 PM–2 AM off-peak window. The expected charging curve is applied to the chosen share of households.
 4. **Peak impact:** The three loads are stacked over the January 16–19, 2018 cold snap (or all of January–February) to show the new peak and what drives it.
